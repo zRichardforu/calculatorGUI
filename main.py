@@ -22,6 +22,7 @@ class MainWindow(QMainWindow):
         layout = QGridLayout()
         main_widget = QWidget()
         self.label = QLabel("")
+        self.label.setStyleSheet("""QLabel{border: 2px solid #3498db; border-radius: 6px; padding: 6px 10px}""")
         layout.addWidget(self.label, 0, 0, 1 ,4)
         for index, text in enumerate(buttons_layout):
             rows = index // 4 + 1
@@ -29,6 +30,7 @@ class MainWindow(QMainWindow):
             a = QPushButton(text)
             layout.addWidget(a, rows, cols)
             self.buttons[text] = a
+            a.setStyleSheet("""QPushButton{border: 2px solid #3498db; border-radius: 6px; padding: 6px 10px}""")
         main_widget.setLayout(layout)
         self.setCentralWidget(main_widget)
         self.on_the_screen = ""

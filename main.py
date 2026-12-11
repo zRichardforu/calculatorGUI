@@ -54,9 +54,6 @@ class MainWindow(QMainWindow):
         self.buttons['8'].clicked.connect(lambda: on8click(self))
         self.buttons['9'].clicked.connect(lambda:on9click(self))
 
-#layout.setColumnMinimumWidth(col, width) и layout.setRowMinimumHeight(row, height) — минимальная ширина столбца и высота строки.
-#layout.setColumnStretch(col, factor) и layout.setRowStretch(row, factor) — пропорции растяжения при увеличении окна (по умолчанию 0 — не растягивается).
-        
 window = MainWindow()
 window.resize(1920, 1080)
 window.show()
